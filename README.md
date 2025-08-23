@@ -8,7 +8,7 @@ _このドキュメントは 生成AIアシスト によって作成されまし
 
 - [Azure App Service - Next.js 15 \& Fastify Example](#azure-app-service---nextjs-15--fastify-example)
   - [目次](#目次)
-  - [📁 プロジェクト構成（最新）](#-プロジェクト構成最新)
+  - [📁 プロジェクト構成](#-プロジェクト構成)
   - [🚀 技術スタック](#-技術スタック)
   - [⚙️ 主要な設定](#️-主要な設定)
     - [Next.js（example-app）](#nextjsexample-app)
@@ -28,7 +28,7 @@ _このドキュメントは 生成AIアシスト によって作成されまし
   - [📚 参考リンク](#-参考リンク)
   - [付録: Entra ID + GitHub OIDC セットアップ（PowerShell）](#付録-entra-id--github-oidc-セットアップpowershell)
 
-## 📁 プロジェクト構成（最新）
+## 📁 プロジェクト構成
 
 ```shell
 nextjs-app-service-example-public/
