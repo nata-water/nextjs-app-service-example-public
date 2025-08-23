@@ -1,17 +1,17 @@
-name: main-example-app-cd
+name: develop-example-app-cd
 
 env:
   # 必要に応じて、以下を変更します
   APP_PROJECT: "example-app"
   # App Serviceの名称を指定します
-  APP_SERVICE_NAME: "YOUR_APP_SERVICE_NAME"
+  APP_SERVICE_NAME: "nata-water-example-app"
 
 on:
   push:
     branches:
-      - main
+      - develop
     paths:
-    # APP_PROJECTと同じ値を設定します
+      # APP_PROJECTと同じ値を設定します
       - "example-app/**"
   workflow_dispatch:
 
@@ -35,6 +35,7 @@ jobs:
           npm install
           npm run build --if-present
           npm run test --if-present
+          npm prune --omit=dev
           rm -rf ./.next/cache
 
       - name: Zip artifact for deployment
